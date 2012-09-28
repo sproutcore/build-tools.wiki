@@ -3,4 +3,5 @@ There is strong community desire for a future build-tools enhancement which woul
 The "Uglify" project (https://github.com/mishoo/UglifyJS) includes tools to analyze code and build a full tree.
 
 Along with sc_require, several parts of the SproutCore framework have implemented build-order workarounds using strings to specify classes or objects that haven't loaded yet. These should be deprecated when no longer needed; as found they should be listed here:
-- The statechart "plugin" command
+- The statechart "plugin" command allows you to specify a substate by string.
+- SC.Record.toOne and .toMany allows you to specify a record type by string.
