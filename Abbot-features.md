@@ -1,11 +1,10 @@
-
 Stage 1:
 - detection (and parsing) of configuration files.
   We will need a replacement for the Buildfiles. JSON has been proposed, and would
   work pretty straightforward, though the editing of a JSON file is not really
   pleasant. A discussion is needed on what to configure exactly, but there are at
   least the following items:
-  A. Frameworks
+  1. Frameworks
     1. combineScripts + combineStylesheets
     2. minifyScripts + minifyStylesheets
     3. createSprite: should all images referred in the framework be packed as a
@@ -20,9 +19,9 @@ Stage 1:
     9. dependencies
     10. buildLanguage
     11. buildVersion
-  B. Apps
-    11. theme: which theme should be used?
-    12. name: what is the name of the app
+  2. Apps
+    12. theme: which theme should be used?
+    13. name: what is the name of the app
 - detection of folders => result is an array with folders
   Reason to do the detection ourselves is that it is hard to have the
   following rules using the node-glob / minimatch syntax (see the gulp example above):
@@ -43,6 +42,7 @@ Stage 1:
        included is either stored in a frameworks folder, or in a themes folder.
        This system can be recursive!
      - a normal framework. Include everything.
+
 Stage 2. Assembling app consists of the running of a set of tasks
   A. Scripts
     1. Scripts need to be sorted, based on the following rules:
