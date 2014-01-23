@@ -94,7 +94,16 @@ Stage 3. Serving or Saving
 
 There are additional wishes for the buildtools such as:
   1. Separate sproutcore versions in one project (very useful for porting)
-  2. Being able to configure sproutcore differently for different applications (only include the frameworks actually necessary)
+  2. Being able to configure sproutcore differently for different applications. A possible scenario is a mobile and a desktop application in the same project, where the mobile app can / should have a different sproutcore configuration than the desktop app.
 
 Abbot features not in Garcon:
   1. Ability to refer to frameworks and subframeworks (:sproutcore/experimental)
+
+New buildtools will:
+  1. use gulp as task runner
+  2. use sc-runtime with SC objects
+  3. wrap gulp in an SC wrapper, where the wrapper will detect apps and frameworks, and parse configuration
+  4. configuration of certain elements will be moved, such as framework dependencies, which will move to a configuration file inside the framework
+
+Actions to take:
+  1. Replace compass in SC because it is not compatible with nodejs
