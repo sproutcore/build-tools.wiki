@@ -98,7 +98,7 @@ There are additional wishes for the buildtools such as:
 
 Abbot features not in Garcon:
   1. Ability to refer to frameworks and subframeworks (:sproutcore/experimental)
-  2. full @2x support for images and sprites
+  2. full @2x support for images and sprites (handled in index.html)
 
 New buildtools will:
   1. use gulp as task runner
