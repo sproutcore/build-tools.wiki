@@ -27,10 +27,7 @@ Stage 1:
   following rules using the node-glob / minimatch syntax (see the gulp example above):
   1. In the project root, take only the apps, modules and frameworks folder
   2. In the apps folder, take all folders
-  3. In every folder inside the apps folder, take the subfolders "controllers", "resources",
-     "*.lproj", "models", "views", "tests" and "fixtures". Fixtures should only be included in
-     development mode. tests should only be included when the configuration has tests
-     enabled.
+  3. In every folder inside the apps folder, take all subfolders. Only two exceptions: "fixtures" should only be included in development mode, and "tests" should only be included when the configuration has tests enabled.
   4. For the modules folder steps 2 and 3 apply
   5. For the frameworks folder, only take the folders which are mentioned in the
      configuration, with the exception of sproutcore, which should override any
