@@ -44,7 +44,7 @@ Stage 1:
      - a normal framework. Include everything.
 
 Stage 2. Assembling app consists of the running of a set of tasks
-  A. Scripts
+  1. Scripts
     1. Scripts need to be sorted, based on the following rules:
       a. core.js comes first, then main.js (if exists)
       b. all other scripts are sorted initially alphabetically, but the order can be
@@ -58,7 +58,7 @@ Stage 2. Assembling app consists of the running of a set of tasks
        arguments.base is removed, sc_super needs to be revisited (is this already the
        case in master?)
     4. Depending on configuration: combining and/or minifying.
-  B. Stylesheets
+  2. Stylesheets
     1. Stylesheets need to be prepended with the contents of the $theme.css file if
        found in the same folder
     2. the theme.css file should be excluded from the list of files to be processed
@@ -71,7 +71,8 @@ Stage 2. Assembling app consists of the running of a set of tasks
        (compass/sass/less)
     6. Stylesheets need to be parsed again by chance to finalize some processes
     7. Depending on configuration stylesheets are minified and combined
-  C. Resources do not have to be parsed but should get a specific url
+  3. Resources do not have to be parsed but should get a specific url
+
  Stage 3. Serving or Saving
    The end product of the build tools is either a package that can be served by the
    development server or saved to disk for deployment.
