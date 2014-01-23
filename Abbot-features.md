@@ -73,7 +73,7 @@ Stage 2. Assembling app consists of the running of a set of tasks
     7. Depending on configuration stylesheets are minified and combined
   3. Resources do not have to be parsed but should get a specific url
 
- Stage 3. Serving or Saving
+Stage 3. Serving or Saving
    The end product of the build tools is either a package that can be served by the
    development server or saved to disk for deployment.
    1. Serving: Serving is essentially a relative build, but has extra's:
