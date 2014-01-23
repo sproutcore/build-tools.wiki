@@ -93,8 +93,8 @@ Stage 3. Serving or Saving
      environments like PhoneGap.
 
 There are additional wishes for the buildtools such as:
-1. Separate sproutcore versions in one project (very useful for porting)
-2. Being able to configure sproutcore differently for different applications (only include the frameworks actually necessary)
+  1. Separate sproutcore versions in one project (very useful for porting)
+  2. Being able to configure sproutcore differently for different applications (only include the frameworks actually necessary)
 
 Abbot features not in Garcon:
-1. Ability to refer to frameworks and subframeworks (:sproutcore/experimental)
+  1. Ability to refer to frameworks and subframeworks (:sproutcore/experimental)
