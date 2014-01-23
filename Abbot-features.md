@@ -43,9 +43,12 @@ Stage 1:
 Stage 2. Assembling app consists of the running of a set of tasks
   1. Scripts
     1. Scripts need to be sorted, based on the following rules:
-      a. core.js comes first, then main.js (if exists)
-      b. all other scripts are sorted initially alphabetically, but the order can be
-         altered by sc_require
+      a. lproj folder
+      b. core.js 
+      c. bootstrap.js, 
+      d. everything alphabetically except for debug/test when not in debug mode, 
+      e. main.js
+      Order can be changed through sc_require.
     2. Scripts need to be parsed for static_url and sc_static references, which need
        to be replaced by a url. In garcon the images need to exist in the framework
        itself. In abbot the rules for where these images can be found are a bit
