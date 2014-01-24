@@ -107,4 +107,4 @@ New buildtools will:
   4. configuration of certain elements will be moved, such as framework dependencies, which will move to a configuration file inside the framework
 
 Actions to take:
-  1. Replace compass in SC because it is not compatible with nodejs
+  1. Replace compass in SC because it is not compatible with nodejs. The reason is that Compass is not simply a bunch of Sass CSS, but also overrides, extends and adds Ruby code. While plain Sass can be run using the node-sass library, it is not possible to override built-in commands without running everything in Ruby.
