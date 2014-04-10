@@ -1,7 +1,7 @@
 Implemented:
-* configuration scheme
-* combined files
-* 
+* configuration scheme (inherited part of the nodified SC environment)
+* combined files (implemented as three array controllers per framework)
+* sc_super replacement (inherited part of the nodified SC environment)
 
 Partly implemented:
 * sass parsing
