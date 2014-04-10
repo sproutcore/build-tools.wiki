@@ -1,3 +1,19 @@
+Implemented:
+* configuration scheme
+* combined files
+* 
+
+Partly implemented:
+* sass parsing
+* slicing
+
+
+Not implemented:
+* compass parsing
+* @if debug code selection
+
+***
+
 Stage 1:
 - detection (and parsing) of configuration files.
   We will need a replacement for the Buildfiles. JSON has been proposed, and would
