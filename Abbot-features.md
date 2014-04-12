@@ -2,14 +2,14 @@ Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented as three array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
+* slicing (on branch compass_ruby still, slows the initial upstart enormously)
 
 Partly implemented:
 * sass parsing
-* slicing
+* compass parsing (compass preparation works)
 
 
 Not implemented:
-* compass parsing
 * @if debug code selection
 
 ***
