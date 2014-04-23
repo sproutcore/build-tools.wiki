@@ -8,6 +8,7 @@ Implemented:
 
 Not implemented:
 * @if debug code selection
+* sc_static
 * slicing (sprites)
 * saving (building)
 * content hashing (unique build number based on content)
