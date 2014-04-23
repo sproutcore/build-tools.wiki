@@ -2,15 +2,14 @@ Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented as three array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
-* slicing (on branch compass_ruby still, slows the initial upstart enormously)
-
-Partly implemented:
+* slicing 
 * sass parsing
-* compass parsing (compass preparation works)
-
+* compass parsing (the part the ace theme uses)
 
 Not implemented:
 * @if debug code selection
+* saving (building)
+* content hashing (unique build number based on content)
 
 ***
 
