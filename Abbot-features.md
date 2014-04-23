@@ -10,6 +10,7 @@ Not implemented:
 * @if debug code selection
 * saving (building)
 * content hashing (unique build number based on content)
+* full @2x support
 
 ***
 
