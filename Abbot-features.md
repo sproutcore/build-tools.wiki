@@ -2,12 +2,13 @@ Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented as three array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
-* slicing 
+* slicing (data urls only)
 * sass parsing
 * compass parsing (the part the ace theme uses)
 
 Not implemented:
 * @if debug code selection
+* slicing (sprites)
 * saving (building)
 * content hashing (unique build number based on content)
 * full @2x support
