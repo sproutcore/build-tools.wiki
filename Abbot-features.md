@@ -9,6 +9,7 @@ Implemented:
 Not implemented:
 * @if debug code selection
 * sc_static
+* testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * saving (building)
 * content hashing (unique build number based on content)
@@ -114,15 +115,5 @@ There are additional wishes for the buildtools such as:
   1. Separate sproutcore versions in one project (very useful for porting)
   2. Being able to configure sproutcore differently for different applications. A possible scenario is a mobile and a desktop application in the same project, where the mobile app can / should have a different sproutcore configuration than the desktop app.
 
-Abbot features not in Garcon:
-  1. Ability to refer to frameworks and subframeworks (:sproutcore/experimental)
-  2. full @2x support for images and sprites (handled in index.html)
 
-New buildtools will:
-  1. use gulp as task runner
-  2. use sc-runtime with SC objects
-  3. wrap gulp in an SC wrapper, where the wrapper will detect apps and frameworks, and parse configuration
-  4. configuration of certain elements will be moved, such as framework dependencies, which will move to a configuration file inside the framework
 
-Actions to take:
-  1. Replace compass in SC because it is not compatible with nodejs. The reason is that Compass is not simply a bunch of Sass CSS, but also overrides, extends and adds Ruby code. While plain Sass can be run using the node-sass library, it is not possible to override built-in commands without running everything in Ruby.
