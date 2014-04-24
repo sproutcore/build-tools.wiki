@@ -1,19 +1,23 @@
 Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
-* combined files (implemented as three array controllers per framework)
+* combined files (implemented using a few array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
 * slicing (data urls only)
 * sass parsing
+* sc_static (untested yet, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
 
 Not implemented:
 * @if debug code selection
-* sc_static
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * saving (building)
 * content hashing (unique build number based on content)
 * full @2x support
+
+Unclear how to implement exactly:
+* For a build include only the graphics that are actually used
+* slicing (sprites)
 
 ***
 
