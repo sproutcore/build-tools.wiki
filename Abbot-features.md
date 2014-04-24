@@ -14,6 +14,7 @@ Not implemented:
 * saving (building)
 * content hashing (unique build number based on content)
 * full @2x support
+* html5 content manifest
 
 Unclear how to implement exactly:
 * For a build include only the graphics that are actually used
