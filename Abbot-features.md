@@ -2,7 +2,7 @@ Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented using a few array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
-* slicing (data urls only)
+* slicing (data urls only, and no pink background to show errors)
 * sass parsing
 * sc_static (untested yet, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
