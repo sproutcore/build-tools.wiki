@@ -13,7 +13,7 @@ Partly implemented:
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
 
 Not implemented:
-* minification
+* minification: part of the problem here is that it can be added to the file class, but then I also have to add the same function to the CombinedFile class, which is not related, or have the minification code directly in the combinedFile controller. A virtual file class would make reuse of the code easier.
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * saving (building)
