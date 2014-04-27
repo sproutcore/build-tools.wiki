@@ -7,9 +7,9 @@ Implemented:
 * sc_static (untested yet, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
 * watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes should also automatically retrigger sorting, a test should be done to see whether this is actually picked up.
+* @if debug code selection
 
 Not implemented:
-* @if debug code selection
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * saving (building)
