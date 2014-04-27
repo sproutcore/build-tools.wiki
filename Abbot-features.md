@@ -2,7 +2,6 @@ Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented using a few array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
-* slicing (data urls only, and no pink background to show errors)
 * sass parsing
 * sc_static (untested yet, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
@@ -11,6 +10,7 @@ Implemented:
 
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
+* slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
 
 Not implemented:
 * minification
