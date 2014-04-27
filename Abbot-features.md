@@ -9,11 +9,14 @@ Implemented:
 * watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes should also automatically retrigger sorting, a test should be done to see whether this is actually picked up.
 * @if debug code selection
 
+Partly implemented: 
+* content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
+
 Not implemented:
+* minification
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * saving (building)
-* content hashing (unique build number based on content)
 * full @2x support
 * html5 content manifest
 * different apps for different languages
