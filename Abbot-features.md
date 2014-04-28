@@ -5,7 +5,7 @@ Implemented:
 * sass parsing
 * sc_static (untested yet, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
-* watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes should also automatically retrigger sorting, a test should be done to see whether this is actually picked up.
+* watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes also automatically retrigger sorting (tested)
 * @if debug code selection
 
 Partly implemented: 
