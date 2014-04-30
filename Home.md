@@ -8,3 +8,5 @@ Make sure that you have Git installed and that the PATH contains C:\Program File
 [[Abbot features]]
 
 [[Saving features]]
+
+[[Supportive repositories]]
