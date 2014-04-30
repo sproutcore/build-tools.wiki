@@ -28,6 +28,8 @@ Unclear how to implement exactly:
 
 ***
 
+**Note: The following is outdated on a few things, but kept around for the valuable bits it still contains of earlier discussions.**
+
 Stage 1:
 - detection (and parsing) of configuration files.
   We will need a replacement for the Buildfiles. JSON has been proposed, and would
