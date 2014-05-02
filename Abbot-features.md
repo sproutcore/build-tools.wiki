@@ -12,6 +12,7 @@ Implemented:
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
+* Windows support (32bit, works under WinXP), no x64 version yet of the slicing library (node-canvas). Please test the current version, and a volunteer to compile a 64 bit version of node-canvas would be very welcome!
 
 Not implemented:
 * minification: part of the problem here is that it can be added to the file class, but then I also have to add the same function to the CombinedFile class, which is not related, or have the minification code directly in the combinedFile controller. A virtual file class would make reuse of the code easier.
