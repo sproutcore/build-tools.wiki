@@ -49,3 +49,14 @@ In a PhoneGap/Cordova environment, it is the easiest to have a relative build, w
 
 ## Additional functionality
 It would be very useful to be able to run separate scripts as a post-build script (semi-)automatically in environments like PhoneGap/Cordova. After every update of the files inside the Cordova environment the cordova app needs to be "refreshed", and a post-build script can take care of this otherwise time consuming manual task.
+
+## Internal urls
+Internally the buildtools will follow the following pattern for an app:
+
+/
+    app_name/
+              index.html => the index.html of the app
+              sproutcore/ => the content of frameworks
+              app_name/ => the content of the app itself
+
+This means that all the frameworks will always be private to the app.
