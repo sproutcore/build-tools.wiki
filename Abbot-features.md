@@ -3,7 +3,7 @@ Implemented:
 * combined files (implemented using a few array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
 * sass parsing
-* sc_static (untested yet, adding api changes which allow cross framework resource lookup)
+* sc_static (should work, adding api changes which allow cross framework resource lookup)
 * compass parsing (the part the ace theme uses)
 * watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes also automatically retrigger sorting (tested)
 * @if debug code selection
