@@ -53,10 +53,12 @@ It would be very useful to be able to run separate scripts as a post-build scrip
 ## Internal urls
 Internally the buildtools will follow the following pattern for an app:
 
+```
 /
     app_name/
               index.html => the index.html of the app
               sproutcore/ => the content of frameworks
               app_name/ => the content of the app itself
+```
 
 This means that all the frameworks will always be private to the app.
