@@ -50,7 +50,7 @@ In a PhoneGap/Cordova environment, it is the easiest to have a relative build, w
 ## Additional functionality
 It would be very useful to be able to run separate scripts as a post-build script (semi-)automatically in environments like PhoneGap/Cordova. After every update of the files inside the Cordova environment the cordova app needs to be "refreshed", and a post-build script can take care of this otherwise time consuming manual task.
 
-## Internal urls
+## Implementation details
 Internally the buildtools will follow the following pattern for an app:
 
 ```
@@ -61,4 +61,18 @@ Internally the buildtools will follow the following pattern for an app:
               app_name/ => the content of the app itself
 ```
 
-This means that all the frameworks will always be private to the app.
+This means that all the frameworks will always be private to the app. When building the app, this url format needs to be converted to the desired kind of target. This is done by a combination of mixins, where a certain mixin causes certain effects because of the task they add, or the way they change specific settings.
+
+ - Relative builds vs Absolute builds are essentially a mixin for a single setting: an urlPrefix for all resources, scripts and stylesheets
+ - Hashed urls add a content hash to the paths or filenames used. This can be done as an adjustment on the folder name of a framework, or as an addition to the file name, depending on the way of combining.
+ - SproutCore as central resource or private resource boils down to a single setting: include SC into the app or not. If not, the app cannot solve it, and the layer above has to do it. It also means that certain urls have to be adjusted, which boils down to omitting the app name from the sproutcore urls.
+ - Supportive frameworks as central resources or private resource boils down to a single setting per framework: include with the app or not.
+ - Combining: This seems to be best done through a single mixin with a few settings:
+   - Combine WrapperFrameworks (like SproutCore) as a whole, only as its subframeworks, or everything as files: Essentially this can be done with four properties: two on the WrapperFramework: 
+      - combineScripts
+      - combineStylesheets
+    and the same on each of the other frameworks. These can be set either individually, by providing a key:value pair instead of a string in the app config, or by setting it on the build.all setting.
+   - Combine supportive frameworks as a whole, as separate frameworks, as a combination of combined and separate (can be done with single setting per framework), or as separate files. This can be selected through a setting on the app (combineFrameworks) and if a certain framework should not be included, it can be set through the combineSeparate setting.
+   - Combine application, or separate files.
+   - Combine application with supportive frameworks: setting on the app: combineWithFrameworks
+   - Combine application with supportive frameworks + Sproutcore: combineAll
