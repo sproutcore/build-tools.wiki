@@ -1,3 +1,5 @@
+This page keeps track of Abbot features (and other features) implemented in the build-tools.
+
 Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented using a few array controllers per framework)
@@ -8,6 +10,7 @@ Implemented:
 * watchers: the buildtools do no longer have to be restarted whenever files are added or deleted. Changes are picked up automatically and cached. The changes also automatically retrigger sorting (tested)
 * @if debug code selection
 * fallback to global frameworks folder in case of a framework not being in the projects frameworks folder (was already in, but didn't work until a fix in sproutcore:team/mauritslamers/sproutnode)
+* installer for frameworks: uses git to checkout a given repository and install it either in the project frameworks folder (default) or in the  build-tools frameworks folder for global access. The build-tools now use this to install sproutcore after the build-tools installation itself has been completed.
 
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
