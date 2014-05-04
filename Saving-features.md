@@ -66,7 +66,7 @@ This means that all the frameworks will always be private to the app. When build
  - Relative builds vs Absolute builds are essentially a mixin for a single setting: an urlPrefix for all resources, scripts and stylesheets
  - Hashed urls add a content hash to the paths or filenames used. This can be done as an adjustment on the folder name of a framework, or as an addition to the file name, depending on the way of combining.
  - SproutCore as central resource or private resource boils down to a single setting: include SC into the app or not. If not, the app cannot solve it, and the layer above has to do it. It also means that certain urls have to be adjusted, which boils down to omitting the app name from the sproutcore urls.
- - Supportive frameworks as central resources or private resource boils down to a single setting per framework: include with the app or not.
+ - Supportive frameworks as central resources or private resource boils down to a single setting per framework: include with the app or not. Certain urls have to be adjusted accordingly.
  - Combining: This seems to be best done through a single mixin with a few settings:
    - Combine WrapperFrameworks (like SproutCore) as a whole, only as its subframeworks, or everything as files: Essentially this can be done with four properties: two on the WrapperFramework: 
       - combineScripts
