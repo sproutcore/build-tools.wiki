@@ -76,3 +76,10 @@ This means that all the frameworks will always be private to the app. When build
    - Combine application, or separate files.
    - Combine application with supportive frameworks: setting on the app: combineWithFrameworks
    - Combine application with supportive frameworks + Sproutcore: combineAll
+
+Another way of offering lots of options is to provide a urlPrefix template. This could get rid of a few properties (useHashedBuilds or something), because it gets calculated when it is necessary.
+For abbot this would be something like:
+
+    /static/@fwname/@language/@contentHash
+
+It is not yet clear how this would work out when different configurations for different frameworks would be required...
