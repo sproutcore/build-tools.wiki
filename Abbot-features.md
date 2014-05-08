@@ -13,6 +13,7 @@ Implemented:
 * installer for frameworks: uses git to checkout a given repository and install it either in the project frameworks folder (default) or in the  build-tools frameworks folder for global access. The build-tools now use this to install sproutcore after the build-tools installation itself has been completed.
 * saving (building)
 * For a build only the resources that are actually used are included
+* minification, can be applied on combined files, and non-combined files.
 
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
@@ -20,7 +21,6 @@ Partly implemented:
 * Windows support (32bit, works under WinXP), no x64 version yet of the slicing library (node-canvas). Please test the current version, and a volunteer to compile a 64 bit version of node-canvas would be very welcome!
 
 Not implemented:
-* minification: part of the problem here is that it can be added to the file class, but then I also have to add the same function to the CombinedFile class, which is not related, or have the minification code directly in the combinedFile controller. A virtual file class would make reuse of the code easier.
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * full @2x support
@@ -131,5 +131,4 @@ Stage 3. Serving or Saving
 There are additional wishes for the buildtools such as:
   1. Separate sproutcore versions in one project (very useful for porting)
   2. Being able to configure sproutcore differently for different applications. A possible scenario is a mobile and a desktop application in the same project, where the mobile app can / should have a different sproutcore configuration than the desktop app.
-
 
