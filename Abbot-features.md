@@ -12,6 +12,7 @@ Implemented:
 * fallback to global frameworks folder in case of a framework not being in the projects frameworks folder (was already in, but didn't work until a fix in sproutcore:team/mauritslamers/sproutnode)
 * installer for frameworks: uses git to checkout a given repository and install it either in the project frameworks folder (default) or in the  build-tools frameworks folder for global access. The build-tools now use this to install sproutcore after the build-tools installation itself has been completed.
 * saving (building)
+* For a build only the resources that are actually used are included
 
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
@@ -27,7 +28,6 @@ Not implemented:
 * different apps for different languages
 
 Unclear how to implement exactly:
-* For a build include only the graphics that are actually used
 * slicing (sprites)
 
 ***
@@ -131,6 +131,5 @@ Stage 3. Serving or Saving
 There are additional wishes for the buildtools such as:
   1. Separate sproutcore versions in one project (very useful for porting)
   2. Being able to configure sproutcore differently for different applications. A possible scenario is a mobile and a desktop application in the same project, where the mobile app can / should have a different sproutcore configuration than the desktop app.
-
 
 
