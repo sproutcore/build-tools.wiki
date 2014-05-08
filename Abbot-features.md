@@ -11,6 +11,7 @@ Implemented:
 * @if debug code selection
 * fallback to global frameworks folder in case of a framework not being in the projects frameworks folder (was already in, but didn't work until a fix in sproutcore:team/mauritslamers/sproutnode)
 * installer for frameworks: uses git to checkout a given repository and install it either in the project frameworks folder (default) or in the  build-tools frameworks folder for global access. The build-tools now use this to install sproutcore after the build-tools installation itself has been completed.
+* saving (building)
 
 Partly implemented: 
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file. Still unclear how to apply this to the end result, except for the creating of a (virtual) file class which contains this functionality and which can be used by the build process. 
@@ -21,7 +22,6 @@ Not implemented:
 * minification: part of the problem here is that it can be added to the file class, but then I also have to add the same function to the CombinedFile class, which is not related, or have the minification code directly in the combinedFile controller. A virtual file class would make reuse of the code easier.
 * testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
-* saving (building)
 * full @2x support
 * html5 content manifest
 * different apps for different languages
