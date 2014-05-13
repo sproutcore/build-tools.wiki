@@ -15,6 +15,7 @@ Implemented:
 * For a build only the resources that are actually used are included
 * minification, can be applied on combined files, and non-combined files.
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file or a framework as a whole
+* proxy support, improving on abbot: simultaneous proxy requests, and a catch all proxy, which proxies every url which does not fit any url in the dev server.
 
 Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
