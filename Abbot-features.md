@@ -16,6 +16,7 @@ Implemented:
 * minification, can be applied on combined files, and non-combined files.
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file or a framework as a whole
 * proxy support, improving on abbot: simultaneous proxy requests, and a catch all proxy, which proxies every url which does not fit any url in the dev server.
+* testing app support (targets.json and wrapping of actual tests in html)
 
 Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
@@ -23,7 +24,6 @@ Partly implemented:
 
 Not implemented:
 * Combining of WrapperFrameworks (such as SproutCore itself)
-* testing app support (targets.json and wrapping of actual tests in html)
 * slicing (sprites)
 * full @2x support
 * html5 content manifest
@@ -133,4 +133,3 @@ Stage 3. Serving or Saving
 There are additional wishes for the buildtools such as:
   1. Separate sproutcore versions in one project (very useful for porting)
   2. Being able to configure sproutcore differently for different applications. A possible scenario is a mobile and a desktop application in the same project, where the mobile app can / should have a different sproutcore configuration than the desktop app.
-
