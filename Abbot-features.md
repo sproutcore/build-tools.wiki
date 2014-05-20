@@ -17,6 +17,7 @@ Implemented:
 * content hashing (unique build number based on content): added a computed property which calculates the SHA1 hash of the processed contents of a file or a framework as a whole
 * proxy support, improving on abbot: simultaneous proxy requests, and a catch all proxy, which proxies every url which does not fit any url in the dev server.
 * testing app support (targets.json and wrapping of actual tests in html)
+* Module support (thanks to Nicolas Badia)
 
 Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
