@@ -33,6 +33,9 @@ Not implemented:
 Unclear how to implement exactly:
 * slicing (sprites)
 
+Extras planned to be implemented: 
+* integrated doc viewer
+
 ***
 
 **Note: The following is outdated on a few things, but kept around for the valuable bits it still contains of earlier discussions.**
