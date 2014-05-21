@@ -18,6 +18,7 @@ Implemented:
 * proxy support, improving on abbot: simultaneous proxy requests, and a catch all proxy, which proxies every url which does not fit any url in the dev server.
 * testing app support (targets.json and wrapping of actual tests in html)
 * Module support (thanks to Nicolas Badia)
+* html5 content manifest (Nicolas Badia)
 
 Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
@@ -27,7 +28,6 @@ Not implemented:
 * Combining of WrapperFrameworks (such as SproutCore itself)
 * slicing (sprites)
 * full @2x support
-* html5 content manifest
 * different apps for different languages
 
 Unclear how to implement exactly:
