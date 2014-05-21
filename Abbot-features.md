@@ -35,6 +35,7 @@ Unclear how to implement exactly:
 
 Extras planned to be implemented: 
 * integrated doc viewer
+* installation of themes similar to installation of frameworks
 
 ***
 
