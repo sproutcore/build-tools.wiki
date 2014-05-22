@@ -1,6 +1,6 @@
 This page keeps track of Abbot features (and other features) implemented in the build-tools.
 
-Implemented:
+### Implemented:
 * configuration scheme (inherited part of the nodified SC environment)
 * combined files (implemented using a few array controllers per framework)
 * sc_super replacement (inherited part of the nodified SC environment)
@@ -19,21 +19,21 @@ Implemented:
 * testing app support (targets.json and wrapping of actual tests in html)
 * Module support (thanks to Nicolas Badia)
 * html5 content manifest (Nicolas Badia)
+* Combining of WrapperFrameworks (such as SproutCore itself)
 
-Partly implemented: 
+### Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
 * Windows support (32bit, works under WinXP), no x64 version yet of the slicing library (node-canvas). Please test the current version, and a volunteer to compile a 64 bit version of node-canvas would be very welcome!
 
-Not implemented:
-* Combining of WrapperFrameworks (such as SproutCore itself)
+### Not implemented:
 * slicing (sprites)
 * full @2x support
 * different apps for different languages
 
-Unclear how to implement exactly:
+### Unclear how to implement exactly:
 * slicing (sprites)
 
-Extras planned to be implemented: 
+### Extras planned to be implemented: 
 * integrated doc viewer
 * installation of themes similar to installation of frameworks
 * post-build script (useful for integrated apps such as cordova and / or couchdb apps)
