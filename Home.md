@@ -10,5 +10,3 @@ Make sure that you have Git installed and that the PATH contains C:\Program File
 [[Saving features]]
 
 [[Supportive repositories]]
-
-[[Buildtools feature wishlist]]
