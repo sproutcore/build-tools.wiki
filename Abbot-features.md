@@ -20,6 +20,8 @@ This page keeps track of Abbot features (and other features) implemented in the 
 * Module support (thanks to Nicolas Badia)
 * html5 content manifest (Nicolas Badia)
 * Combining of WrapperFrameworks (such as SproutCore itself)
+* full @2x support
+* different apps for different languages
 
 ### Partly implemented: 
 * slicing: currently data urls only, and no magenta background to show errors. The code to add the magenta background is already present in the slicing, but commented out, because it caused a magenta edge around all pictures where Abbot didn't for the same app (todos_three)
@@ -27,8 +29,6 @@ This page keeps track of Abbot features (and other features) implemented in the 
 
 ### Not implemented:
 * slicing (sprites)
-* full @2x support
-* different apps for different languages
 
 ### Unclear how to implement exactly:
 * slicing (sprites)
